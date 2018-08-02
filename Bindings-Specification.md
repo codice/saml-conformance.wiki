@@ -1,4 +1,3 @@
-# Bindings Specification
 This file tracks the testing coverage of the SAML Bindings specification.
 
 ### Legend
