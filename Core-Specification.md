@@ -1,4 +1,3 @@
-# Core Specification
 This file tracks the testing coverage of the SAML Core specification.
 
 ### Legend
